@@ -1,0 +1,30 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Output files (large binaries — don't commit rasters or model files)
+output/*.tif
+output/*.rds
+output/*.png
+output/*.csv
+!output/.gitkeep
+
+# Data (never commit raw field data or large rasters)
+data/raw/*
+data/rasters/*
+data/boundary/*
+!data/raw/.gitkeep
+!data/rasters/.gitkeep
+!data/boundary/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
